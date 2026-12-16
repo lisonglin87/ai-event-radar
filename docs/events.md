@@ -1,6 +1,6 @@
 # AI / 技术活动归档
 
-最后更新：2026-12-15 07:16 · 共 306 条
+最后更新：2026-12-16 04:40 · 共 309 条
 
 | 活动 | 主办 | 时间 | 形式 | 报名状态 | 链接 |
 | --- | --- | --- | --- | --- | --- |
@@ -10,7 +10,7 @@
 | AI创作者集结外滩·AI艺术TALK | Inclusion·外滩大会 | 2026-09-09 | 上海黄浦世博园区 | ❓ 待确认 | [报名/详情](https://www.inclusionconf.com/) |
 | 创新者舞台·AI艺术TALK | Inclusion·外滩大会 | 2026-09-09 | 上海 | ❓ 待确认 | [报名/详情](https://www.inclusionconf.com/) |
 | 蚂蚁战投首届AI Demo Day | 蚂蚁集团战略投资 | 2026-09-10 | 上海 | ❓ 待确认 | [报名/详情](https://www.inclusionconf.com/) |
-| 2026 Inclusion·外滩大会 | 外滩大会组委会（蚂蚁集团） | 2026-09-09 ~ 2026-09-12 | 上海黄浦世博园区 | ❓ 待确认 | [报名/详情](https://static.inclusionconf.com/static/images/26%E5%A4%96%E6%BB%A9%E5%A4%A7%E4%BC%9A%E5%8F%82%E4%BC%9A%E6%89%8B%E5%86%8C_%E5%AE%98%E7%BD%91%E6%94%BE%E7%BD%AE%E7%89%88.pdf) |
+| 2026 Inclusion·外滩大会 | 外滩大会组委会（蚂蚁集团） | 2026-09-09 ~ 2026-09-12 | 上海黄浦世博园区 | ❓ 待确认 | [报名/详情](https://www.inclusionconf.com/) |
 | 《AI经济增长新范式与社会价值重构》论坛 | Inclusion·外滩大会 | 2026-09-12 | 上海 | ❓ 待确认 | [报名/详情](https://www.inclusionconf.com/) |
 | 《智能体时代的安全坐标与责任边界》论坛 | Inclusion·外滩大会 | 2026-09-12 | 上海 | ❓ 待确认 | [报名/详情](https://www.inclusionconf.com/) |
 | 「地球伙伴计划」蚂蚁森林绿色科技创新赛 | 蚂蚁森林 | 2026-09-12 | 上海黄浦世博园区 | ❓ 待确认 | [报名/详情](https://www.inclusionconf.com/) |
@@ -122,6 +122,7 @@
 | CES 2027 | Techmeme 活动日历 | 2027-01-06 ~ 2027-01-09 | Las Vegas | ✅ 报名中 | [报名/详情](https://www.techmeme.com/r2/www.ces.tech_-Whslh1AN.htm) |
 | CES 2027 | CTA | 2027-01-06 ~ 2027-01-09 | Las Vegas | ✅ 报名中 | [报名/详情](https://www.techmeme.com/r2/www.ces.tech_-Whslh1AN.htm) |
 | CES 2027 | Consumer Technology Association | 2027-01-06 ~ 2027-01-09 | Las Vegas | ✅ 报名中 | [报名/详情](https://www.techmeme.com/r2/www.ces.tech_-Whslh1AN.htm) |
+| DeFy'27 | Major League Hacking | 2027-01-09 ~ 2027-01-10 | Chennai, Tamil Nadu, IN | ❓ 待确认 | [报名/详情](https://defy.daocommunity.in/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=DeFy%2727) |
 | DeltaHacks | Major League Hacking | 2027-01-09 ~ 2027-01-10 | Hamilton, Ontario, CA | ❓ 待确认 | [报名/详情](https://www.deltahacks.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=DeltaHacks) |
 | Hack Canada 2027 | Major League Hacking | 2027-01-08 ~ 2027-01-10 | Toronto, Ontario, CA | ❓ 待确认 | [报名/详情](https://hackcanada.org/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Hack+Canada+2027) |
 | SB Hacks XIII | Major League Hacking | 2027-01-09 ~ 2027-01-10 | Isla Vista, CA, US | ❓ 待确认 | [报名/详情](https://sbhacks.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=SB+Hacks+XIII) |
@@ -140,9 +141,10 @@
 | AI Software Factory Summit | Moderne | 2027-02-22 ~ 2027-02-24 | Miami | ❓ 待确认 | [报名/详情](https://www.techmeme.com/r2/moderne.ai_ai-software-factory_-L4dPXEqe.htm) |
 | HYBRID: Nvidia GTC | NVIDIA | 2027-03-15 ~ 2027-03-18 | 线上 | ❓ 待确认 | [报名/详情](https://www.techmeme.com/r2/www.nvidia.com_gtc_-3dLqJuFd.htm) |
 | KubeCon + CloudNativeCon Europe 2027 | Linux Foundation | 2027-03-15 ~ 2027-03-18 | Barcelona, Spain | ✅ 报名中 | [报名/详情](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/register/) |
-| NVIDIA GTC 2027 | NVIDIA | 2027-03-15 ~ 2027-03-18 | 线上 | 🕒 未开启 | [报名/详情](https://www.nvidia.com/en-us/events/) |
+| NVIDIA GTC 2027 | NVIDIA | 2027-03-15 ~ 2027-03-18 | 线上 | ✅ 报名中 | [报名/详情](https://www.nvidia.com/en-us/events/) |
 | Adobe Summit 2027 | Adobe | 2027-03-22 ~ 2027-03-25 | 线上 | ❓ 待确认 | [报名/详情](https://www.techmeme.com/r2/summit.adobe.com_na_-YB0jlssl.htm) |
 | HYBRID: Adobe Summit | Adobe | 2027-03-22 ~ 2027-03-25 | 线上 | ❓ 待确认 | [报名/详情](https://www.techmeme.com/r2/summit.adobe.com_na_-YB0jlssl.htm) |
+| OpenSearchCon 2027 | Linux Foundation | 2027-04-07 ~ 2027-04-08 | Berlin, Germany | ❓ 待确认 | [报名/详情](https://events.linuxfoundation.org/) |
 | PyTorch Conference Europe 2027 | PyTorch Foundation | 2027-04-08 ~ 2027-04-09 | Amsterdam, Netherlands | ✅ 报名中 | [报名/详情](https://events.linuxfoundation.org/pytorch-conference-europe/register/) |
 | Google Cloud Next 2027 | Google Cloud | 2027-04-13 ~ 2027-04-15 | 拉斯维加斯 | ❓ 待确认 | [报名/详情](https://reg.googlecloudevents.com/flow/googlecloud/next27/vegas/page/home?utm_source=cgc-site&utm_medium=et&utm_campaign=FY27-Q2-GLOBAL-GLO39599-physicalevent-er-next27-GA-mc-266744&utm_content=save-the-date-dev-dot-google-events-page&utm_term=-) |
 | HPSF Conference 2027 | High Performance Software Foundation (HPSF) | 2027-04-12 ~ 2027-04-16 | Montreal, Canada | ✅ 报名中 | [报名/详情](https://events.linuxfoundation.org/) |
@@ -153,7 +155,7 @@
 | Open Nexus China 2027 | PyTorch | 2027-05-12 ~ 2027-05-13 | Shanghai, China | ❓ 待确认 | [报名/详情](https://pytorch.org/events/) |
 | Open Nexus China 2027（AGNTSummit + KubeCon + CloudNativeCon + PyTorch Conference + vLLM Conference） | Linux Foundation | 2027-05-12 ~ 2027-05-13 | Shanghai, China | ❓ 待确认 | [报名/详情](https://events.linuxfoundation.org/) |
 | Microsoft Build 2027 | Microsoft | 2027-06-09 ~ 2027-06-10 | San Francisco | 🕒 未开启 | [报名/详情](https://aka.ms/build/info) |
-| CVPR 2027 | IEEE / CVF | 2027-06-20 ~ 2027-06-24 | Seattle WA | ✅ 报名中 | [报名/详情](https://cvpr.thecvf.com/Conferences/2027/Pricing2) |
+| CVPR 2027 | IEEE / CVF | 2027-06-20 ~ 2027-06-24 | Seattle, WA, USA | ✅ 报名中 | [报名/详情](https://cvpr.thecvf.com/Conferences/2027/Pricing2) |
 | CVPR 2027 (IEEE/CVF Conference on Computer Vision and Pattern Recognition) | IEEE / CVF | 2027-06-20 ~ 2027-06-24 | Seattle, WA, USA | ✅ 报名中 | [报名/详情](https://cvpr.thecvf.com/Conferences/2027/Pricing2) |
 | CVPR 2027 计算机视觉与模式识别会议 | IEEE / CVF | 2027-06-20 ~ 2027-06-24 | Seattle WA | ❓ 待确认 | [报名/详情](https://cvpr.thecvf.com/) |
 | ICML 2027 (Forty-Fourth International Conference on Machine Learning) | ICML | 2027-07-31 ~ 2027-08-06 | Riocentro, Rio de Janeiro, Brazil | ❓ 待确认 | [报名/详情](https://icml.cc/) |
@@ -161,6 +163,7 @@
 | Open Nexus India 2027 | PyTorch | 2027-09-09 ~ 2027-09-10 | Bengaluru, India | ❓ 待确认 | [报名/详情](https://pytorch.org/events/) |
 | PyTorch Conference North America 2027 | PyTorch | 2027-10-06 ~ 2027-10-07 | San Jose, USA | ❓ 待确认 | [报名/详情](https://pytorch.org/events/) |
 | Microsoft Ignite 2027 | Microsoft | 2027-11-16 ~ 2027-11-19 | San Francisco | 🕒 未开启 | [报名/详情](https://aka.ms/ignite/info) |
+| AWS re:Invent 2027 | AWS | 2027-11-29 ~ 2027-12-03 | — | ❓ 待确认 | [报名/详情](https://aws.amazon.com/cn/events/reinvent/) |
 | TechCrunch Disrupt 2027 | TechCrunch | 2027-12-06 ~ 2027-12-08 | San Francisco, CA | 🕒 未开启 | [报名/详情](https://techcrunch.com/events/techcrunch-disrupt/) |
 | StrictlyVC 2027 Events | TechCrunch | 2027-01-01 ~ 2027-12-31 | — | 🕒 未开启 | [报名/详情](https://techcrunch.com/events/strictlyvc-2027-events/#h-join-the-waitlist) |
 | 2026 Google DevFest 谷歌开发者节 | Google | ? | — | ❓ 待确认 | [报名/详情](https://segmentfault.com/e/1160000048313717) |
@@ -222,7 +225,7 @@
 | GitHub Universe 2027 通知订阅 | GitHub | ? | — | 🕒 未开启 | [报名/详情](https://reg.githubuniverse.com/flow/github/universe26/getnotified) |
 | GitHub Universe on the Road | GitHub | ? | 多个城市（具体城市未列出） | ❓ 待确认 | [报名/详情](https://githubuniverse.com/on-the-road) |
 | GitHub, the agent native engineering system | Microsoft | ? | 线上 | ✅ 报名中 | [报名/详情](https://ignite.microsoft.com/en-US/sessions/1787856616924001Efgs-1791588070871001CRTW) |
-| Google Cloud Next | Google Cloud | ? | — | ❓ 待确认 | [报名/详情](https://www.techmeme.com/events) |
+| Google Cloud Next 2027 | Google Cloud | ? | — | ❓ 待确认 | [报名/详情](https://www.techmeme.com/events) |
 | Google Cloud 使用 Gemini 进行构建 | Google Cloud | ? | — | ❓ 待确认 | [报名/详情](https://cloud.google.com/events/build-with-gemini-2026?e=48754805&hl=zh-cn) |
 | Google Cloud 墨西哥城峰会 | Google Cloud | ? | 墨西哥城 | ❓ 待确认 | [报名/详情](https://cloudonair.withgoogle.com/events/google-cloud-summit-mexico-2026-cdmx) |
 | Google 地图开发者社区日 | Google Developers | ? | — | ❓ 待确认 | [报名/详情](https://goo.gle/4iGiLGa) |
@@ -277,7 +280,7 @@
 | 乐奇Rokid黑客松·深圳站 | 乐奇Rokid | ? | 深圳 | ✅ 报名中 | [报名/详情](https://news.google.com/rss/articles/CBMieEFVX3lxTE9UWERERUN0bENScC1nRzlvYnlXUXAwU3Z1VWlUd1dja1loMENWajliY2prZk1Ec3NGaVh1eVpnZE5naGVaR3ZIZE1BcW9jNFVVaVYtRlVUQnRuc0wtZVp0TTctM2N6VS1ILXRxOVdLVHRlNTYwdElvbA?oc=5) |
 | 云技术系列 / 实验：OnAir 版 | Google Cloud | ? | 线上 | ❓ 待确认 | [报名/详情](https://cloudonair.withgoogle.com/events/apac-cts-labs-onair-q4-2026?utm_source=dgc-site&utm_medium=et&utm_campaign=FY26-Q4-APAC-APA40163-onlineevent-er-cts-loa-281996&utm_content=apac_cts_labs_onair_global_developers_event_website&utm_term=-) |
 | 云技术系列：Gemini at Work | Google Cloud | ? | 线上 | ❓ 待确认 | [报名/详情](https://cloudonair.withgoogle.com/events/apac-cts-gemini-at-work-q4-2026?utm_source=dgc-site&utm_medium=et&utm_campaign=FY26-Q4-APAC-APA40179-onlineevent-er-cts-gaw-239979&utm_content=apac_cts_gemini_at_work_global_developers_event_website&utm_term=-) |
-| 人工智能与网络安全能力建设高级研修班 | 世界互联网大会 | ? | 香港 | ✅ 报名中 | [报名/详情](https://news.google.com/rss/articles/CBMiakFVX3lxTE9kcWNBZThLTXdmVmNTM3JMRmxidy1HWDhlN1pXdDlidVJHNXo1MDBPbDRkQl8yYWMtWW1lNDIwTVY4NFl1LWU5bjc4TG5FUXktMU1TUndBTmNzRnE4SUVvSlFHenNSMDVQa2c?oc=5) |
+| 人工智能与网络安全能力建设高级研修班 | 世界互联网大会 | ? | 香港 | ❓ 待确认 | [报名/详情](https://news.google.com/rss/articles/CBMiakFVX3lxTE9kcWNBZThLTXdmVmNTM3JMRmxidy1HWDhlN1pXdDlidVJHNXo1MDBPbDRkQl8yYWMtWW1lNDIwTVY4NFl1LWU5bjc4TG5FUXktMU1TUndBTmNzRnE4SUVvSlFHenNSMDVQa2c?oc=5) |
 | 人工智能标准国际化论坛 | 世界人工智能大会 WAIC | ? | — | ❓ 待确认 | [报名/详情](https://www.worldaic.com.cn/register) |
 | 人工智能标准国际化论坛（WAIC 2026） | 世界人工智能大会 WAIC | ? | — | ❓ 待确认 | [报名/详情](https://www.worldaic.com.cn/register) |
 | 使用 Gemini 进行构建 | Google Cloud | ? | — | ❓ 待确认 | [报名/详情](https://cloud.google.com/events/build-with-gemini-2026?e=48754805&hl=zh-cn) |
@@ -287,7 +290,7 @@
 | 告别跨库慢查询！KaiwuDB 多模查询与性能调优实战 | KaiwuDB | ? | 线上 | ❓ 待确认 | [报名/详情](https://segmentfault.com/events) |
 | 外滩黑客松·AI Coding大赛 | Inclusion·外滩大会 | ? | 上海 | ❓ 待确认 | [报名/详情](https://www.inclusionconf.com/) |
 | 天玑开发者大会 | MediaTek | ? | — | ✅ 报名中 | [报名/详情](https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxSEc3ckx1Zy1LX0RaeWRrZ1VuTXJ4cXZ4ZEd0YllPNGgxOFQxZ0haRm5lR3lxLUZTMjROMDVReWYzMlpLZzlnYkM0SE5UeXBV?oc=5) |
-| 学军中学国庆期间“黑客松” | 学军中学 | ? | — | ✅ 报名中 | [报名/详情](https://news.google.com/rss/articles/CBMid0FVX3lxTE91WDIyM05mTkNPMGw4OUhvM3ZaN1hJa050UXpUNUZYUnlaRVh3dXJudDVrVi1JV3Zpal9RaFBuYkZESnJ3VVZSNHk5Y3hkTHdVZFlCZVU4eENOai1GcTFqODRWNDgtWE42N3NQWnFLalJWRlQ5Y0Vj?oc=5) |
+| 学军中学国庆期间“黑客松” | 学军中学 | ? | — | ❓ 待确认 | [报名/详情](https://news.google.com/rss/articles/CBMid0FVX3lxTE91WDIyM05mTkNPMGw4OUhvM3ZaN1hJa050UXpUNUZYUnlaRVh3dXJudDVrVi1JV3Zpal9RaFBuYkZESnJ3VVZSNHk5Y3hkTHdVZFlCZVU4eENOai1GcTFqODRWNDgtWE42N3NQWnFLalJWRlQ5Y0Vj?oc=5) |
 | 学军中学国庆黑客松 | 学军中学 | ? | — | ✅ 报名中 | [报名/详情](https://news.google.com/rss/articles/CBMid0FVX3lxTE91WDIyM05mTkNPMGw4OUhvM3ZaN1hJa050UXpUNUZYUnlaRVh3dXJudDVrVi1JV3Zpal9RaFBuYkZESnJ3VVZSNHk5Y3hkTHdVZFlCZVU4eENOai1GcTFqODRWNDgtWE42N3NQWnFLalJWRlQ5Y0Vj?oc=5) |
 | 当智能体成为主力军，Infra 和我们应该如何进化？ | SegmentFault 活动 | ? | — | ❓ 待确认 | [报名/详情](https://segmentfault.com/e/1160000048360565) |
 | 支付宝AI支付黑客松 | 支付宝 | ? | — | ✅ 报名中 | [报名/详情](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBBa3d1b004UUdTZU1uNGphNS1EVWJxdnU0TUpibVhsalFLSkpQN2I0LTRyOWNTUkI4QWdYbnEyVnhSc0tObzZzcDB5NjU?oc=5) |
