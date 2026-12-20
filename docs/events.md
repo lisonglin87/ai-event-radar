@@ -1,6 +1,6 @@
 # AI / 技术活动归档
 
-最后更新：2026-12-19 15:20 · 共 333 条
+最后更新：2026-12-20 15:33 · 共 335 条
 
 | 活动 | 主办 | 时间 | 形式 | 报名状态 | 链接 |
 | --- | --- | --- | --- | --- | --- |
@@ -117,7 +117,7 @@
 | QCon AI New York | QCon | 2026-12-15 ~ 2026-12-16 | New York | ❓ 待确认 | [报名/详情](https://www.techmeme.com/r2/newyork.qcon.ai_-Lk6xHbgs.htm) |
 | Agent潮起，重构算力！HAIC 2026 | SegmentFault 活动 | 2026-12-26 | — | ❓ 待确认 | [报名/详情](https://segmentfault.com/e/1160000048443800) |
 | HAIC 2026 | SegmentFault 活动 | 2026-12-26 | — | ❓ 待确认 | [报名/详情](https://segmentfault.com/e/1160000048443800) |
-| 支付宝AI支付年度黑客松 | 支付宝 | ? ~ 2026-12-26 | — | ✅ 报名中 | [报名/详情](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5STC1ucmNzcnd6M2JJUnowYm9KNmxxb29NUkdEMnBCVEhHX0JVX0VWc19yZU1TUmxfSDRYa2EwaUpBX0hWTkotUw?oc=5) |
+| 支付宝AI支付年度黑客松 | 支付宝 | 2026-12-26 | — | ✅ 报名中 | [报名/详情](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5STC1ucmNzcnd6M2JJUnowYm9KNmxxb29NUkdEMnBCVEhHX0JVX0VWc19yZU1TUmxfSDRYa2EwaUpBX0hWTkotUw?oc=5) |
 | Chaos Communication Congress (40C3) | Chaos Computer Club | 2026-12-27 ~ 2026-12-30 | Hamburg | ❓ 待确认 | [报名/详情](https://www.techmeme.com/r2/events.ccc.de_congress_2026_infos_startpage.html-slAofI2W.htm) |
 | CES 2027 | Techmeme 活动日历 | 2027-01-06 ~ 2027-01-09 | Las Vegas | ✅ 报名中 | [报名/详情](https://www.techmeme.com/r2/www.ces.tech_-Whslh1AN.htm) |
 | CES 2027 | CTA | 2027-01-06 ~ 2027-01-09 | Las Vegas | ✅ 报名中 | [报名/详情](https://www.techmeme.com/r2/www.ces.tech_-Whslh1AN.htm) |
@@ -135,7 +135,7 @@
 | nwHacks | Major League Hacking | 2027-01-16 ~ 2027-01-17 | Vancouver, British Columbia, CA | ❓ 待确认 | [报名/详情](https://nwhacks.io/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=nwHacks) |
 | nwHacks | Major League Hacking / nwHacks | 2027-01-16 ~ 2027-01-17 | Vancouver, British Columbia, CA | ❓ 待确认 | [报名/详情](https://nwhacks.io/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=nwHacks) |
 | uOttaHack 9 | Major League Hacking | 2027-01-15 ~ 2027-01-17 | Ottawa, Ontario, CA | ❓ 待确认 | [报名/详情](https://2027.uottahack.ca/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=uOttaHack+9) |
-| TritonNext 2027 | FlagOS Community | 2027-01-22 ~ 2027-01-24 | Beijing, China | ❓ 待确认 | [报名/详情](https://pytorch.org/events/) |
+| TritonNext 2027 | FlagOS Community | 2027-01-22 ~ 2027-01-24 | Beijing, China（Zhongguancun National Innovation Demonstration Zone Exhibition Center） | ❓ 待确认 | [报名/详情](https://pytorch.org/events/) |
 | GTC Summit São Paulo | PyTorch | 2027-01-28 | Transamerica Expo Center, São Paulo | ❓ 待确认 | [报名/详情](https://pytorch.org/events/) |
 | NDC London | NDC Conferences | 2027-01-25 ~ 2027-01-29 | London | ❓ 待确认 | [报名/详情](https://www.techmeme.com/r2/ndclondon.com_-FJM957Jp.htm) |
 | Embedded Vision Summit 2027 | Embedded Vision Alliance | 2027-02-02 ~ 2027-02-04 | San Francisco | ❓ 待确认 | [报名/详情](https://www.techmeme.com/r2/embeddedvisionsummit.com_-YyFUfX4r.htm) |
@@ -147,18 +147,18 @@
 | AI Software Factory Summit | Moderne | 2027-02-22 ~ 2027-02-24 | Miami | ❓ 待确认 | [报名/详情](https://www.techmeme.com/r2/moderne.ai_ai-software-factory_-L4dPXEqe.htm) |
 | HYBRID: Nvidia GTC 2027 | Nvidia | 2027-03-15 ~ 2027-03-18 | 线上 | ❓ 待确认 | [报名/详情](https://www.techmeme.com/r2/www.nvidia.com_gtc_-3dLqJuFd.htm) |
 | KubeCon + CloudNativeCon Europe | Linux Foundation / CNCF | 2027-03-15 ~ 2027-03-18 | Barcelona, Spain | ✅ 报名中 | [报名/详情](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/register/) |
-| NVIDIA GTC 2027 | NVIDIA | 2027-03-15 ~ 2027-03-18 | San Jose | ✅ 报名中 | [报名/详情](https://www.nvidia.com/en-us/events/) |
+| NVIDIA GTC 2027 | NVIDIA | 2027-03-15 ~ 2027-03-18 | San Jose | ✅ 报名中 | [报名/详情](https://www.nvidia.com/gtc/events/) |
 | Adobe Summit 2027 | Adobe | 2027-03-22 ~ 2027-03-25 | 线上 | ❓ 待确认 | [报名/详情](https://www.techmeme.com/r2/summit.adobe.com_na_-YB0jlssl.htm) |
 | HYBRID: Adobe Summit 2027 | Adobe | 2027-03-22 ~ 2027-03-25 | 线上 | ❓ 待确认 | [报名/详情](https://www.techmeme.com/r2/summit.adobe.com_na_-YB0jlssl.htm) |
 | OpenSearchCon | Linux Foundation | 2027-04-07 ~ 2027-04-08 | Berlin, Germany | ✅ 报名中 | [报名/详情](https://events.linuxfoundation.org/) |
 | PyTorch Conference Europe 2027 | PyTorch Foundation | 2027-04-08 ~ 2027-04-09 | Amsterdam, Netherlands | ✅ 报名中 | [报名/详情](https://events.linuxfoundation.org/pytorch-conference-europe/register/) |
-| Google Cloud Next '27 大会 | Google Cloud | 2027-04-13 ~ 2027-04-15 | 拉斯维加斯 | ❓ 待确认 | [报名/详情](https://reg.googlecloudevents.com/flow/googlecloud/next27/vegas/page/home?utm_source=cgc-site&utm_medium=et&utm_campaign=FY27-Q2-GLOBAL-GLO39599-physicalevent-er-next27-GA-mc-266744&utm_content=save-the-date-dev-dot-google-events-page&utm_term=-) |
+| Google Cloud Next '27 | Google Cloud | 2027-04-13 ~ 2027-04-15 | 拉斯维加斯 | ❓ 待确认 | [报名/详情](https://reg.googlecloudevents.com/flow/googlecloud/next27/vegas/page/home?utm_source=cgc-site&utm_medium=et&utm_campaign=FY27-Q2-GLOBAL-GLO39599-physicalevent-er-next27-GA-mc-266744&utm_content=save-the-date-dev-dot-google-events-page&utm_term=-) |
 | Google Cloud Next 2027 | Google Cloud | 2027-04-13 ~ 2027-04-15 | 拉斯维加斯 | ❓ 待确认 | [报名/详情](https://reg.googlecloudevents.com/flow/googlecloud/next27/vegas/page/home?utm_source=cgc-site&utm_medium=et&utm_campaign=FY27-Q2-GLOBAL-GLO39599-physicalevent-er-next27-GA-mc-266744&utm_content=save-the-date-dev-dot-google-events-page&utm_term=-) |
 | HPSF Conference | High Performance Software Foundation (HPSF) | 2027-04-12 ~ 2027-04-16 | Montreal, Canada | ✅ 报名中 | [报名/详情](https://events.linuxfoundation.org/) |
 | Confidential Computing Summit 2027 | Linux Foundation | 2027-04-19 ~ 2027-04-20 | San Francisco, United States | ❓ 待确认 | [报名/详情](https://events.linuxfoundation.org/) |
 | AGNTCon + MCPCon North America 2027 | Linux Foundation | 2027-04-28 ~ 2027-04-29 | San Francisco, United States | ❓ 待确认 | [报名/详情](https://events.linuxfoundation.org/) |
 | AGNTCon + MCPCon North America: The AI Agents Conference | Linux Foundation | 2027-04-28 ~ 2027-04-29 | San Francisco, United States | ❓ 待确认 | [报名/详情](https://events.linuxfoundation.org/) |
-| ICLR 2027 (The Fifteenth International Conference on Learning Representations) | ICLR | 2027-04-26 ~ 2027-04-30 | California | 🕒 未开启 | [报名/详情](https://iclr.cc/Conferences/2027/Dates) |
+| ICLR 2027 - The Fifteenth International Conference on Learning Representations | ICLR | 2027-04-26 ~ 2027-04-30 | California | 🕒 未开启 | [报名/详情](https://iclr.cc/Conferences/2027/Dates) |
 | ICLR 2027 — The Fifteenth International Conference on Learning Representations | ICLR | 2027-04-26 ~ 2027-04-30 | California | 🕒 未开启 | [报名/详情](https://iclr.cc/Conferences/2027/Dates) |
 | Open Nexus China 2027 | PyTorch | 2027-05-12 ~ 2027-05-13 | Shanghai, China | ❓ 待确认 | [报名/详情](https://pytorch.org/events/) |
 | Open Nexus China 2027（AGNTSummit + KubeCon + CloudNativeCon + PyTorch Conference + vLLM Conference） | Linux Foundation | 2027-05-12 ~ 2027-05-13 | Shanghai, China | ❓ 待确认 | [报名/详情](https://events.linuxfoundation.org/) |
@@ -170,7 +170,7 @@
 | ICML 2027 — Forty-Fourth International Conference on Machine Learning | ICML | 2027-07-31 ~ 2027-08-06 | Riocentro, Rio de Janeiro, Brazil | ❓ 待确认 | [报名/详情](https://icml.cc/) |
 | IOTE 2027 第26届深圳国际物联网展 | SegmentFault 活动 | 2027-09-01 ~ 2027-09-03 | 深圳国际会展中心（宝安） | ❓ 待确认 | [报名/详情](https://segmentfault.com/e/1160000048403815) |
 | Open Nexus India 2027 | PyTorch | 2027-09-09 ~ 2027-09-10 | Bengaluru, India | ❓ 待确认 | [报名/详情](https://pytorch.org/events/) |
-| PyTorch Conference North America 2027 | PyTorch Foundation | 2027-10-06 ~ 2027-10-07 | San Jose, USA | ❓ 待确认 | [报名/详情](https://pytorch.org/events/) |
+| PyTorch Conference North America 2027 | PyTorch | 2027-10-06 ~ 2027-10-07 | San Jose, USA | ❓ 待确认 | [报名/详情](https://pytorch.org/events/) |
 | Microsoft Ignite 2027 | Microsoft | 2027-11-16 ~ 2027-11-19 | San Francisco | 🕒 未开启 | [报名/详情](https://aka.ms/ignite/info) |
 | AWS re:Invent 2027 | AWS | 2027-11-29 ~ 2027-12-03 | — | ❓ 待确认 | [报名/详情](https://aws.amazon.com/cn/events/reinvent/) |
 | TechCrunch Disrupt 2027 | TechCrunch | 2027-12-06 ~ 2027-12-08 | San Francisco, CA | 🕒 未开启 | [报名/详情](https://techcrunch.com/events/techcrunch-disrupt/) |
@@ -195,6 +195,7 @@
 | 2026小游戏开发者大会 | GameRes游资网（报道方，主办方未明确） | ? | 杭州 | ✅ 报名中 | [报名/详情](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBMLXlsUDRVY3pBYTBrdGxsSkx3dl9jeFhqbHE5QzFaZ2UxWmNiQkFFNk5qTDFYbkdld3MyUmJSYVBXR0I0OUx4ejRJTQ?oc=5) |
 | 2026小游戏开发者大会 | unknown | ? | 杭州 | ❓ 待确认 | [报名/详情](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBMLXlsUDRVY3pBYTBrdGxsSkx3dl9jeFhqbHE5QzFaZ2UxWmNiQkFFNk5qTDFYbkdld3MyUmJSYVBXR0I0OUx4ejRJTQ?oc=5) |
 | 2026开放原子开发者大会 | 开放原子开源基金会 | ? | — | ❓ 待确认 | [报名/详情](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5GaHdLSXkzZFpYdl80VkNsZ01zT3lFWnFQa2N2dmRobDM0clQtc21ycHFQYkFwZ0xxZDhRelRrT2QzZEhuZUFsc3VOTEZhUklOcVF3OGQ0NDhKSEFJZExScGtpbGRFdw?oc=5) |
+| 2026开源鸿蒙技术大会 | 开源鸿蒙 | ? | 南京 | ❓ 待确认 | [报名/详情](https://news.google.com/rss/articles/CBMiS0FVX3lxTE95NnN0d3htS3pjQzBpa2ltUkh3dEFQQTdERURDdmd3c3N5Vmd6aDRIc2hnMUJLa1FLS0YtZ3NqX1BkWjR0T09uM0Y5VQ?oc=5) |
 | 2026张江具身智能开发者大会 | 张江 | ? | 张江 | ✅ 报名中 | [报名/详情](https://news.google.com/rss/articles/CBMihwFBVV95cUxPeWRVM1RUbTNwaXNCSWg3UjAxTGM3RlJUajkzMHRzV05SSnFBLUh0dmYxRno5cUdUWlVqTjZLUWhsWkY2b2lBWm1HRjRITlZTaFVpWlBadjVFR2hGMWFvVGdSYmxQb193aWFKOWZLNXhsY2x2WWVzV0RKNnBYMmdhaEt2ZW8wNTA?oc=5) |
 | 2026科学智能大会 |  | ? | — | ✅ 报名中 | [报名/详情](https://news.google.com/rss/articles/CBMickFVX3lxTFBZVnZPMjFIMEVmaF9lUEc3R3J6YXF6SzduOUR0eG9nazVKUnZsNmNQVktWZFlkcmdld2RqSjhHbjNWQ1NqcDBlbjJoT3JJR3NwX1BZM2M4Yi1oV0pmZ2pLaHpCamRGbTJ5ZXpNRnJRSFZxZw?oc=5) |
 | 2026稀土掘金JueJinXLab 年度大会 | 稀土掘金 | ? | — | ✅ 报名中 | [报名/详情](https://news.google.com/rss/articles/CBMidEFVX3lxTE1yX2dkSnNOc05ocklNSTMxMWNNb04xVTlBVmU3Yi0ta1FPZ0w5dmhHOWZBZlpwOEk5MjFrU05zb0twbkx5WFAzYWhKMmp2bW5xcGNPaXRpZG5ySEd4ZS1IRGtwaHBISVlvaGZVb0t1QWVMT00w?oc=5) |
@@ -222,7 +223,7 @@
 | AWS 合作伙伴网络研讨会 | AWS | ? | 线上 | ❓ 待确认 | [报名/详情](https://aws.amazon.com/cn/webinars/partner-webinars/?trk=ep_card_event_page&events-master-partner-webinars.sort-by=item.additionalFields.startDateTime&events-master-partner-webinars.sort-order=asc&awsf.type=*all&awsf.category=*all&awsf.use-case=*all) |
 | AWSome Day 在线会议 | AWS | ? | 线上 | ❓ 待确认 | [报名/详情](https://aws.amazon.com/cn/events/awsome-day/?trk=ep_card_main_event_page) |
 | Agent League Hackathon | Microsoft | ? | 线上 | ✅ 报名中 | [报名/详情](https://info.microsoft.com/Agents-League-Hackathon-Registration.html) |
-| Agents Forum New York | Anthropic | ? | New York | ❓ 待确认 | [报名/详情](https://www.anthropic.com/events/agents-forum-nyc) |
+| Agents Forum New York | Anthropic | ? | New York | 🕒 未开启 | [报名/详情](https://www.anthropic.com/events/agents-forum-nyc) |
 | Agents for Impact：数字 AI 竞技场和数字黑客马拉松 | Google Cloud | ? | 线上 | ❓ 待确认 | [报名/详情](https://cloudonair.withgoogle.com/events/ai-arena-2027) |
 | Anthropic at AWS Summit Washington, D.C. 2026 | Anthropic | ? | Walter E. Washington Convention Center | ❓ 待确认 | [报名/详情](https://www.anthropic.com/events/anthropic-at-aws-summit-dc-2026) |
 | Anthropic at Microsoft Ignite 2026 | Anthropic | ? | — | ❓ 待确认 | [报名/详情](https://www.anthropic.com/events/anthropic-at-microsoft-ignite-2026) |
@@ -260,11 +261,11 @@
 | London PyTorch Meetup #29 | PyTorch 社区，与 Imperial College London 合办，Modal 赞助 | ? | London | ❓ 待确认 | [报名/详情](https://pytorch.org/events/) |
 | MatrixNEXT 2026 参赛报名 | SegmentFault 活动 | ? | — | ✅ 报名中 | [报名/详情](https://segmentfault.com/events) |
 | MatrixNEXT 2026 报名开启-观众报名 | SegmentFault 活动 | ? | — | ✅ 报名中 | [报名/详情](https://segmentfault.com/e/1160000048353849) |
-| MatrixNEXT 2026 观众报名 | SegmentFault 活动 | ? | — | ✅ 报名中 | [报名/详情](https://segmentfault.com/e/1160000048353849) |
+| MatrixNEXT 2026（观众报名） | SegmentFault 活动 | ? | — | ✅ 报名中 | [报名/详情](https://segmentfault.com/e/1160000048353849) |
 | Microsoft Build 2026 | Microsoft | ? | — | 🕒 未开启 | [报名/详情](https://aka.ms/build/info) |
 | Microsoft Ignite 线上数字实验室 | Microsoft | ? | 线上 | ✅ 报名中 | [报名/详情](https://aka.ms/MSIgniteFY27RegNow) |
-| NVIDIA GTC Washington, D.C. | NVIDIA | ? | Washington, D.C. | ❓ 待确认 | [报名/详情](https://www.nvidia.com/en-us/events/) |
-| NeurIPS 2026 (The Fortieth Annual Conference on Neural Information Processing Systems) | NeurIPS / Neural Information Processing Systems Foundation | ? | Sydney, Atlanta, Paris | ✅ 报名中 | [报名/详情](https://neurips.cc/Register/view-registration) |
+| NVIDIA GTC Washington, D.C. | NVIDIA | ? | Washington, D.C. | ✅ 报名中 | [报名/详情](https://www.nvidia.com/gtc/dc/pricing/) |
+| NeurIPS 2026 (The Fortieth Annual Conference on Neural Information Processing Systems) | NeurIPS / Neural Information Processing Systems Foundation | ? | Sydney, Atlanta, Paris | ❓ 待确认 | [报名/详情](https://neurips.cc/Register/view-registration) |
 | NeurIPS 2026 Author Registration | NeurIPS | ? | Sydney, Atlanta, Paris | ✅ 报名中 | [报名/详情](https://neurips.cc/Conferences/2026/AuthorRegistration) |
 | NeurIPS 2026 PyTorch Foundation / CNCF / AAIF Evening Reception | PyTorch Foundation, CNCF, Agentic AI Foundation | ? | Sydney, Australia | ❓ 待确认 | [报名/详情](https://pytorch.org/events/) |
 | NeurIPS 2026 PyTorch Foundation 晚间招待会 | PyTorch Foundation, CNCF, Agentic AI Foundation | ? | Sydney, Australia | ❓ 待确认 | [报名/详情](https://pytorch.org/events/) |
@@ -273,7 +274,7 @@
 | NeurIPS 2026 赞助商/展商申请（Sponsor & Exhibitor Application） | NeurIPS | ? | Sydney, Atlanta, Paris | ⛔ 已截止 | [报名/详情](https://neurips.cc/sponsors/prospectus) |
 | NeurIPS 2026（第40届神经信息处理系统大会） | NeurIPS / Neural Information Processing Systems Foundation | ? | Sydney, Atlanta, Paris | ✅ 报名中 | [报名/详情](https://neurips.cc/Register/view-registration) |
 | Nexus香港2026 构建未来，守护当下 | SegmentFault 活动 | ? | 香港 | ❓ 待确认 | [报名/详情](https://segmentfault.com/e/1160000048315530) |
-| OPC超级个体创新创业大赛 | OPC | ? | 上海 | ✅ 报名中 | [报名/详情](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBSOUp1dlE1ZldYbFRrLXpEcGdVM05lVndPNnNwczU2dkVXMXhhRkVGNGJhbFhWZjF2d1JuQVBqYndZeUNWQkhKR1daeUlranRYSUQ5VXYxV3NldFV1TUhoNDNUQnk?oc=5) |
+| OPC超级个体创新创业大赛 |  | ? | 上海 | ✅ 报名中 | [报名/详情](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBSOUp1dlE1ZldYbFRrLXpEcGdVM05lVndPNnNwczU2dkVXMXhhRkVGNGJhbFhWZjF2d1JuQVBqYndZeUNWQkhKR1daeUlranRYSUQ5VXYxV3NldFV1TUhoNDNUQnk?oc=5) |
 | Open Source Summit Japan | Linux Foundation | ? | Japan | ✅ 报名中 | [报名/详情](https://events.linuxfoundation.org/open-source-summit-japan/register/) |
 | PG赋能.开元共筑.智创未来——PostgreSQL中文社区走进天津大学 | PostgreSQL中文社区 | ? | 天津大学 | ❓ 待确认 | [报名/详情](https://segmentfault.com/e/1160000048409813) |
 | PyTorch Day China 2026 | Linux Foundation | ? | China | ❓ 待确认 | [报名/详情](https://www.lfopensource.cn/pytorch-day-china/) |
@@ -292,6 +293,7 @@
 | openKylin开发者大会2025 | 开放原子开源基金会 / openKylin | ? | — | ❓ 待确认 | [报名/详情](https://news.google.com/rss/articles/CBMiZkFVX3lxTE85VlhBOUo2dHNwTm1ZbHUzTGctU0lNVVF2OXh4Z19pRzFiTHFyWWRsaG1MdTU3eS1SMjg4b3M5aThDUVpPNlprdjJJNnFUOGV0SXpyc1pUXzN3VEczZkctLWctUllyZw?oc=5) |
 | openKylin开源论坛 | openKylin | ? | — | ✅ 报名中 | [报名/详情](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1hTHBRaEhUd0ZUeS1JMFNzLXk1S3hlTGg1dlhLcW5aaDZVZ0xaVEtvNnQ0cDREd2NfRkJFN2h5X3U1M3JxQ3JBbFRpaw?oc=5) |
 | openKylin开源论坛：全球开发者共探AI与操作系统融合 | openKylin | ? | — | ✅ 报名中 | [报名/详情](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1hTHBRaEhUd0ZUeS1JMFNzLXk1S3hlTGg1dlhLcW5aaDZVZ0xaVEtvNnQ0cDREd2NfRkJFN2h5X3U1M3JxQ3JBbFRpaw?oc=5) |
+| x402 {payload} North America | Linux Foundation | ? | North America | ✅ 报名中 | [报名/详情](https://events.linuxfoundation.org/x402-payload-north-america/register/) |
 | “人机共育 · 重塑大学”人工智能+教育论坛 | 世界人工智能大会 WAIC | ? | — | ❓ 待确认 | [报名/详情](https://www.worldaic.com.cn/register) |
 | “人机共育 · 重塑大学”人工智能+教育论坛（WAIC 2026） | 世界人工智能大会 WAIC | ? | — | ❓ 待确认 | [报名/详情](https://www.worldaic.com.cn/register) |
 | 《AI重塑金融范式：可信AI与金融智能体前沿论坛》 | 外滩大会组委会 | ? | 上海黄浦世博园区 | ❓ 待确认 | [报名/详情](https://www.inclusionconf.com/) |
