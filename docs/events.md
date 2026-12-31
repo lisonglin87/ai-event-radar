@@ -1,6 +1,6 @@
 # AI / 技术活动归档
 
-最后更新：2026-12-30 20:45 · 共 348 条
+最后更新：2026-12-31 17:44 · 共 348 条
 
 | 活动 | 主办 | 时间 | 形式 | 报名状态 | 链接 |
 | --- | --- | --- | --- | --- | --- |
@@ -174,7 +174,7 @@
 | ICML 2027 (Forty-Fourth International Conference on Machine Learning) | ICML | 2027-07-31 ~ 2027-08-06 | Riocentro, Rio de Janeiro, Brazil | ❓ 待确认 | [报名/详情](https://icml.cc/) |
 | ICML 2027 — Forty-Fourth International Conference on Machine Learning | ICML | 2027-07-31 ~ 2027-08-06 | Riocentro, Rio de Janeiro, Brazil | ❓ 待确认 | [报名/详情](https://icml.cc/) |
 | IOTE 2027 第26届深圳国际物联网展 | SegmentFault 活动 | 2027-09-01 ~ 2027-09-03 | 深圳国际会展中心（宝安） | ❓ 待确认 | [报名/详情](https://segmentfault.com/e/1160000048403815) |
-| Open Nexus India 2027 | PyTorch | 2027-09-09 ~ 2027-09-10 | Bengaluru, India | ❓ 待确认 | [报名/详情](https://pytorch.org/events/) |
+| Open Nexus India 2027 | PyTorch | 2027-09-09 ~ 2027-09-10 | Bengaluru | ❓ 待确认 | [报名/详情](https://pytorch.org/events/) |
 | PyTorch Conference North America 2027 | PyTorch | 2027-10-06 ~ 2027-10-07 | San Jose | ❓ 待确认 | [报名/详情](https://pytorch.org/events/) |
 | Microsoft Ignite 2027 | Microsoft | 2027-11-16 ~ 2027-11-19 | San Francisco | 🕒 未开启 | [报名/详情](https://aka.ms/ignite/info) |
 | AWS re:Invent 2027 | AWS | 2027-11-29 ~ 2027-12-03 | — | ❓ 待确认 | [报名/详情](https://aws.amazon.com/cn/events/) |
@@ -231,7 +231,7 @@
 | AWS 合作伙伴网络研讨会 | AWS | ? | 线上 | ❓ 待确认 | [报名/详情](https://aws.amazon.com/cn/webinars/partner-webinars/?trk=ep_card_event_page&events-master-partner-webinars.sort-by=item.additionalFields.startDateTime&events-master-partner-webinars.sort-order=asc&awsf.type=*all&awsf.category=*all&awsf.use-case=*all) |
 | AWSome Day 在线会议 | AWS | ? | 线上 | ❓ 待确认 | [报名/详情](https://aws.amazon.com/cn/events/awsome-day/?trk=ep_card_main_event_page) |
 | Agent League Hackathon | Microsoft | ? | 线上 | ✅ 报名中 | [报名/详情](https://info.microsoft.com/Agents-League-Hackathon-Registration.html) |
-| Agents Forum New York | Anthropic | ? | The Venetian Resort | ❓ 待确认 | [报名/详情](https://www.anthropic.com/events/agents-forum-nyc) |
+| Agents Forum New York | Anthropic | ? | New York | ❓ 待确认 | [报名/详情](https://www.anthropic.com/events/agents-forum-nyc) |
 | Agents for Impact：数字 AI 竞技场和数字黑客马拉松 | Google Cloud | ? | 线上 | ❓ 待确认 | [报名/详情](https://cloudonair.withgoogle.com/events/ai-arena-2027) |
 | Anthropic at AWS Summit Washington, D.C. 2026 | Anthropic | ? | Walter E. Washington Convention Center | ❓ 待确认 | [报名/详情](https://www.anthropic.com/events/anthropic-at-aws-summit-dc-2026) |
 | Anthropic at Microsoft Ignite 2026 | Anthropic | ? | — | ❓ 待确认 | [报名/详情](https://www.anthropic.com/events/anthropic-at-microsoft-ignite-2026) |
@@ -242,7 +242,7 @@
 | Claude Camp for Customers | Anthropic | ? | — | ❓ 待确认 | [报名/详情](https://www.anthropic.com/events/claude-camp-for-customers) |
 | Claude Founder House London | Anthropic | ? | London, UK | ❓ 待确认 | [报名/详情](https://www.anthropic.com/events/claude-founder-house-london) |
 | Claude Founder House Paris | Anthropic | ? | Paris, France | ❓ 待确认 | [报名/详情](https://www.anthropic.com/events/claude-founder-house-paris) |
-| Claude Founder House San Francisco | Anthropic | ? | Terra Gallery, San Francisco | ❓ 待确认 | [报名/详情](https://www.anthropic.com/events/claude-founder-house-san-francisco) |
+| Claude Founder House San Francisco | Anthropic | ? | San Francisco | ❓ 待确认 | [报名/详情](https://www.anthropic.com/events/claude-founder-house-san-francisco) |
 | Claude Founder House Stockholm | Anthropic | ? | Stockholm | ❓ 待确认 | [报名/详情](https://www.anthropic.com/events/claude-founder-house-stockholm) |
 | Cloud OnAir：Cloud Run 专场 | Google Cloud | ? | 线上 | ❓ 待确认 | [报名/详情](https://cloudonair.withgoogle.com/events/run-agents-responsibly-cloud-run-via-sandboxes) |
 | Cloud OnAir：Cloud Run 专题 | Google Cloud | ? | 线上 | ❓ 待确认 | [报名/详情](https://cloudonair.withgoogle.com/events/run-agents-responsibly-cloud-run-via-sandboxes) |
@@ -275,7 +275,7 @@
 | MatrixNEXT 2026 观众报名 | SegmentFault 活动 | ? | — | ✅ 报名中 | [报名/详情](https://segmentfault.com/e/1160000048353849) |
 | Microsoft Build 2026 | Microsoft | ? | — | 🕒 未开启 | [报名/详情](https://aka.ms/build/info) |
 | Microsoft Ignite 线上数字实验室 | Microsoft | ? | 线上 | ✅ 报名中 | [报名/详情](https://aka.ms/MSIgniteFY27RegNow) |
-| NVIDIA GTC Washington, D.C. | NVIDIA | ? | Washington, D.C. | ❓ 待确认 | [报名/详情](https://www.nvidia.com/en-us/events/) |
+| NVIDIA GTC Washington, D.C. | NVIDIA | ? | Washington, D.C. | ✅ 报名中 | [报名/详情](https://www.nvidia.com/gtc/dc/pricing/) |
 | NeurIPS 2026 (The Fortieth Annual Conference on Neural Information Processing Systems) | NeurIPS / Neural Information Processing Systems Foundation | ? | Sydney, Atlanta, Paris | ✅ 报名中 | [报名/详情](https://neurips.cc/Register/view-registration) |
 | NeurIPS 2026 Author Registration | NeurIPS | ? | Sydney, Atlanta, Paris | ✅ 报名中 | [报名/详情](https://neurips.cc/Conferences/2026/AuthorRegistration) |
 | NeurIPS 2026 PyTorch Foundation / CNCF / AAIF Evening Reception | PyTorch Foundation, CNCF, Agentic AI Foundation | ? | Sydney, Australia | ❓ 待确认 | [报名/详情](https://pytorch.org/events/) |
